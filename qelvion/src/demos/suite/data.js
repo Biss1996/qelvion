@@ -1,4 +1,4 @@
-// Seed data for Qelvion Business Suite — a fictional hardware & building-supplies distributor "Mwangaza Supplies".
+// Seed data for Qoda Business Suite — a fictional hardware & building-supplies distributor "Mwangaza Supplies".
 let s = 23;
 const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
 const pick = (a) => a[Math.floor(rnd() * a.length)];

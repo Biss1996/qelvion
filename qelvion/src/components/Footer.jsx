@@ -31,7 +31,7 @@ export default function Footer() {
       </div>
       <div className="relative border-t border-white/10">
         <div className="container-q flex flex-col gap-3 py-6 text-xs sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Qelvion Technologies. {site.tagline}</p>
+          <p>© {new Date().getFullYear()} Qoda Technologies. {site.tagline}</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <Link to="/about" className="hover:text-white">About</Link>
             <Link to="/contact" className="hover:text-white">Contact</Link>

@@ -1,8 +1,8 @@
-# Qelvion Technologies — Website, Demo Lab & Lead Platform
+# Qoda Technologies — Website, Demo Lab & Lead Platform
 
 **Technology Beyond Expectations.**
 
-A production-ready commercial platform for Qelvion Technologies:
+A production-ready commercial platform for Qoda Technologies:
 
 - **Marketing website** — homepage, 10 service pages, Demo Lab, M-Pesa page, 7 market/solution pages, 7 paid-campaign landing pages, about, contact, legal.
 - **Demo Lab** — six fully interactive demo applications, each with a preview video, reset button, "Build Something Similar" CTA and a pre-filled enquiry form.
@@ -20,7 +20,7 @@ A production-ready commercial platform for Qelvion Technologies:
 Requirements: **Node.js 22.5 or newer** (`node -v`). Nothing else — no database to install.
 
 ```bash
-cd qelvion
+cd qoda
 npm install
 cp .env.example .env        # Windows: copy .env.example .env
 npm run dev
@@ -36,7 +36,7 @@ Open:
 | API health | http://localhost:8787/api/health |
 
 **First admin login.** If you leave `ADMIN_EMAIL` / `ADMIN_PASSWORD` empty in `.env`, a development login is created and printed in the terminal:
-`admin@qelvion.local` / `ChangeMe-Qelvion-2026!` — set your own in `.env` before sharing anything.
+`admin@qoda.local` / `ChangeMe-Qoda-2026!` — set your own in `.env` before sharing anything.
 
 **Sample enquiries.** `npm run db:seed` adds eight clearly marked `[SAMPLE]` enquiries (all `@example.com`) so the admin dashboard has something to show. Never run it on production.
 
@@ -49,12 +49,12 @@ npm start          # serves website + API on http://localhost:8787
 
 ### Using PostgreSQL locally (optional)
 
-Locally the app uses an embedded SQLite file (`data/qelvion-dev.sqlite`) so it runs with zero setup. To match production exactly:
+Locally the app uses an embedded SQLite file (`data/qoda-dev.sqlite`) so it runs with zero setup. To match production exactly:
 
 ```bash
 docker compose up -d
 # in .env:
-DATABASE_URL=postgres://qelvion:qelvion@localhost:5432/qelvion
+DATABASE_URL=postgres://qoda:qoda@localhost:5432/qoda
 ```
 
 Migrations run automatically on start (`npm run db:migrate` to run them manually).
@@ -70,7 +70,7 @@ npm test
 ## Project structure
 
 ```
-qelvion/
+qoda/
 ├── index.html                 # HTML shell (server injects per-page SEO tags)
 ├── vite.config.js             # React + Tailwind v4, /api proxy in dev
 ├── src/

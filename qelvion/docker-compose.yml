@@ -1,20 +1,20 @@
 # Optional: run PostgreSQL locally (mirrors production). Without it, the app uses an embedded SQLite file.
 #   docker compose up -d
-#   then set DATABASE_URL=postgres://qelvion:qelvion@localhost:5432/qelvion in .env
+#   then set DATABASE_URL=postgres://qoda:qoda@localhost:5432/qoda in .env
 services:
   postgres:
     image: postgres:16-alpine
     environment:
-      POSTGRES_USER: qelvion
-      POSTGRES_PASSWORD: qelvion
-      POSTGRES_DB: qelvion
+      POSTGRES_USER: qoda
+      POSTGRES_PASSWORD: qoda
+      POSTGRES_DB: qoda
     ports:
       - "5432:5432"
     volumes:
-      - qelvion-pg:/var/lib/postgresql/data
+      - qoda-pg:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U qelvion"]
+      test: ["CMD-SHELL", "pg_isready -U qoda"]
       interval: 5s
       retries: 10
 volumes:
-  qelvion-pg:
+  qoda-pg:

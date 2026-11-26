@@ -1,4 +1,8 @@
-// Fictional catalogue for the "Kito Market" storefront (powered by Qelvion Commerce).
+// Fictional catalogue for the "Kito Market" storefront (powered by Qoda Commerce).
+// Set to true AFTER you add real product photos to public/media/shop/ (named <product-id>.jpg — see the
+// README there). While false, the store shows the built-in illustrations and makes no image requests.
+export const SHOP_PHOTOS = false;
+
 export const CATEGORIES = ['All', 'Audio', 'Wearables', 'Computing', 'Home', 'Fashion', 'Coffee & Tea'];
 
 export const ZONES_KE = [

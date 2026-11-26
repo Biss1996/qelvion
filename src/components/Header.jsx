@@ -25,7 +25,7 @@ export default function Header() {
     <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled || open ? 'bg-midnight/90 shadow-lg shadow-black/10 backdrop-blur-xl' : 'bg-transparent'}`}>
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-white focus:px-3 focus:py-2 focus:text-ink">Skip to content</a>
       <div className="container-q flex h-[72px] items-center justify-between gap-6">
-        <Link to="/" aria-label="Qelvion Technologies home"><Logo /></Link>
+        <Link to="/" aria-label="Qoda Technologies home"><Logo /></Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
           <div className="relative" onMouseEnter={() => setMega(true)} onMouseLeave={() => setMega(false)}>

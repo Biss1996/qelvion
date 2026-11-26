@@ -16,7 +16,7 @@ export function whatsappUrl(message) {
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 }
 
-export function WhatsAppLink({ message = 'Hello Qelvion, I’d like to discuss a project.', location = 'inline', className = '', children }) {
+export function WhatsAppLink({ message = 'Hello Qoda, I’d like to discuss a project.', location = 'inline', className = '', children }) {
   const { market } = whatsappNumber();
   return (
     <a
@@ -41,7 +41,7 @@ export function WhatsAppIcon({ className = 'h-6 w-6' }) {
 export default function WhatsAppFloat() {
   return (
     <WhatsAppLink location="floating" className="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-white shadow-xl shadow-black/20 transition hover:scale-105 animate-pulse-ring" >
-      <span className="sr-only">Chat with Qelvion on WhatsApp</span>
+      <span className="sr-only">Chat with Qoda on WhatsApp</span>
       <WhatsAppIcon className="h-7 w-7" />
     </WhatsAppLink>
   );

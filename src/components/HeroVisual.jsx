@@ -37,7 +37,7 @@ export default function HeroVisual() {
         <div className="rounded-[22px] bg-gradient-to-b from-navy-2 to-navy p-4">
           <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-white/20" />
           <p className="text-[10px] font-semibold uppercase tracking-widest text-emerald-400">M-PESA</p>
-          <p className="mt-2 text-[13px] leading-snug text-white">Pay <b>KES 4,850</b> to <b>QELVION STORE</b>?</p>
+          <p className="mt-2 text-[13px] leading-snug text-white">Pay <b>KES 4,850</b> to <b>QODA STORE</b>?</p>
           <div className="mt-3 flex gap-1.5">{[0, 1, 2, 3].map((i) => <span key={i} className="h-2 w-2 rounded-full bg-white/70" />)}</div>
           <div className="mt-4 flex items-center gap-2 rounded-xl bg-emerald-500/15 px-3 py-2 text-[11px] font-medium text-emerald-300">
             <LuCircleCheck className="h-4 w-4" /> Verified server-side

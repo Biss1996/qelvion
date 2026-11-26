@@ -20,7 +20,7 @@ Kenya versions show KES and M-Pesa; `-intl` versions show USD and card checkout.
 npm run meta:export                                   # → exports/meta/ad-copy-*.csv and catalog-*.csv
 npm run meta:export -- --out ~/Desktop/meta           # choose where the files go
 npm run meta:export -- --only ads                     # only the ad copy sheets
-npm run meta:export -- --site https://qelvion.com     # base URL for links, images and videos (default)
+npm run meta:export -- --site https://qodatec.com     # base URL for links, images and videos (default)
 ```
 
 The first run creates `marketing/prices.json`. Fill in starting-from prices (`null` = leave that service out), then run it again to get `catalog-kes.csv` and `catalog-usd.csv`. No server or login is needed.
@@ -37,7 +37,7 @@ curl -X POST "https://graph.facebook.com/v21.0/<PRODUCT_FEED_ID>/uploads" \
 - Meta requires these fields for every catalog item: id, title, description, availability, condition, price, link, image_link and brand — **price is mandatory**. Enter a *starting-from* price only for the services you want listed; blank ones are left out. Never list a price you won't honour.
 - One feed per currency: KES for Kenya, USD for international. `custom_label_0` is `Kenya` / `International` so you can build product sets per market.
 - Each item carries its demo video in `video[0].url` (a direct MP4 link) for Advantage+ catalog ads.
-- Images, videos and links must be reachable on your **live HTTPS site** — export from production (or set `SITE_URL=https://qelvion.com`) so the URLs point to qelvion.com.
+- Images, videos and links must be reachable on your **live HTTPS site** — export from production (or set `SITE_URL=https://qodatec.com`) so the URLs point to qodatec.com.
 - Catalogs are designed for products. They work for listing services, but for a services business **lead-generation video ads usually perform better**; use the catalog mainly for retargeting and your shop tab.
 
 ## About the ad copy sheet

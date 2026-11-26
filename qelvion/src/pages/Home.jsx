@@ -24,7 +24,7 @@ export default function Home() {
   const ref = useReveal();
   useSeo({
     title: null,
-    description: 'Qelvion Technologies designs and builds websites, custom software, SaaS products, mobile apps, business automation and M-Pesa payment integrations for businesses in Kenya and worldwide.',
+    description: 'Qoda Technologies designs and builds websites, custom software, SaaS products, mobile apps, business automation and M-Pesa payment integrations for businesses in Kenya and worldwide.',
     path: '/',
     jsonLd: [
       { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: site.url, logo: `${site.url}/brand/icon-512.png`, slogan: site.tagline, email: env.contactEmail, areaServed: ['KE', 'US', 'GB', 'CA'], address: { '@type': 'PostalAddress', addressLocality: 'Nairobi', addressCountry: 'KE' } },
@@ -46,7 +46,7 @@ export default function Home() {
               Digital products that <span className="text-gradient">grow your business.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-q">
-              Qelvion Technologies designs, builds and runs websites, custom software, SaaS platforms, mobile apps, automation and M-Pesa payment systems for ambitious businesses in Kenya and around the world.
+              Qoda Technologies designs, builds and runs websites, custom software, SaaS platforms, mobile apps, automation and M-Pesa payment systems for ambitious businesses in Kenya and around the world.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link to="/contact" className="btn-primary !px-6 !py-4 text-base">Request a Free Consultation <LuArrowRight /></Link>
@@ -171,7 +171,7 @@ export default function Home() {
       <section className="py-20 sm:py-28">
         <div className="container-q grid gap-14 lg:grid-cols-2">
           <div>
-            <SectionHeading eyebrow="Why Qelvion" title="Built on principles you can verify" />
+            <SectionHeading eyebrow="Why Qoda" title="Built on principles you can verify" />
             <div className="mt-10 grid gap-4 sm:grid-cols-2">
               {principles.map((p) => (
                 <div key={p.t} className="reveal card p-6">

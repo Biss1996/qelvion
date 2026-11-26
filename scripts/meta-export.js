@@ -2,7 +2,7 @@
 // Export Meta (Facebook/Instagram) marketing files from the terminal — same output as Admin → Marketing.
 //
 //   npm run meta:export                         # writes everything into exports/meta/
-//   npm run meta:export -- --site https://qelvion.com --out ~/Desktop/meta
+//   npm run meta:export -- --site https://qodatec.com --out ~/Desktop/meta
 //   npm run meta:export -- --only ads           # just the ad copy sheets
 //   npm run meta:export -- --only catalog       # just the catalog feeds
 //
@@ -20,7 +20,7 @@ const { services } = await import('../src/content/services.js');
 
 const args = process.argv.slice(2);
 const opt = (name, def) => { const i = args.indexOf(`--${name}`); return i >= 0 && args[i + 1] ? args[i + 1] : def; };
-const siteUrl = opt('site', process.env.SITE_URL && /^https:/.test(process.env.SITE_URL) ? process.env.SITE_URL : 'https://qelvion.com').replace(/\/$/, '');
+const siteUrl = opt('site', process.env.SITE_URL && /^https:/.test(process.env.SITE_URL) ? process.env.SITE_URL : 'https://qodatec.com').replace(/\/$/, '');
 const outDir = path.resolve(opt('out', 'exports/meta').replace(/^~(?=\/)/, process.env.HOME || '~'));
 const only = opt('only', 'all');
 const pricesFile = path.resolve(opt('prices', 'marketing/prices.json'));
@@ -31,7 +31,7 @@ const write = (name, text) => { const f = path.join(outDir, name); fs.writeFileS
 const show = (f) => (f.startsWith(root + path.sep) ? path.relative(root, f) : f);
 
 if (!/^https:\/\//.test(siteUrl)) console.log(c.y(`! ${siteUrl} is not HTTPS — Meta can only fetch images/videos/links from your live https site.`));
-console.log(c.b(`\nQelvion → Meta export`) + c.d(`  (links point to ${siteUrl})\n`));
+console.log(c.b(`\nQoda → Meta export`) + c.d(`  (links point to ${siteUrl})\n`));
 
 if (only === 'all' || only === 'ads') {
   for (const market of ['KE', 'INTL']) {

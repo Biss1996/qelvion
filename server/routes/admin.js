@@ -102,7 +102,7 @@ router.get('/leads.csv', editor, async (req, res) => {
   const cell = (x) => { const s = x == null ? '' : x instanceof Date ? x.toISOString() : String(x); const safe = /^[=+\-@]/.test(s) ? `'${s}` : s; return `"${safe.replace(/"/g, '""')}"`; };
   await audit(req, 'leads.export', { meta: { count: rows.length } });
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="qelvion-leads-${new Date().toISOString().slice(0, 10)}.csv"`);
+  res.setHeader('Content-Disposition', `attachment; filename="qoda-leads-${new Date().toISOString().slice(0, 10)}.csv"`);
   res.send([cols.join(','), ...rows.map((r) => cols.map((c) => cell(r[c])).join(','))].join('\n'));
 });
 
@@ -265,7 +265,7 @@ router.post('/marketing/catalog.csv', editor, async (req, res) => {
   if (!rows.length) return res.status(400).json({ error: 'Add a "starting from" price for at least one service — Meta requires a price on every catalog item.' });
   await audit(req, 'marketing.catalog_export', { meta: { currency, count: rows.length } });
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="qelvion-meta-catalog-${currency.toLowerCase()}.csv"`);
+  res.setHeader('Content-Disposition', `attachment; filename="qoda-meta-catalog-${currency.toLowerCase()}.csv"`);
   res.send(toCsv(CATALOG_COLUMNS, rows));
 });
 
@@ -274,6 +274,6 @@ router.get('/marketing/ads.csv', any, async (req, res) => {
   const rows = adRows({ market, siteUrl: config.siteUrl });
   await audit(req, 'marketing.ads_export', { meta: { market } });
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="qelvion-meta-ad-copy-${market.toLowerCase()}.csv"`);
+  res.setHeader('Content-Disposition', `attachment; filename="qoda-meta-ad-copy-${market.toLowerCase()}.csv"`);
   res.send(toCsv(Object.keys(rows[0]), rows));
 });

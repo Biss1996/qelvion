@@ -25,7 +25,7 @@ export function catalogRows({ currency = 'KES', prices = {}, siteUrl }) {
     const demo = s.demo ? demoBySlug[s.demo] : null;
     const videoFile = demo ? `${videoTag(demo, market)}-4x5.mp4` : null;
     rows.push({
-      id: `qelvion-${s.slug}`,
+      id: `qoda-${s.slug}`,
       title: s.name,
       description: `${s.intro} ${s.features.map((f) => f.t).join(' · ')}.`.slice(0, 5000),
       availability: 'in stock',
@@ -33,7 +33,7 @@ export function catalogRows({ currency = 'KES', prices = {}, siteUrl }) {
       price: `${price.toFixed(2)} ${currency}`,
       link: `${siteUrl}/services/${s.slug}?${utm(market, s.slug, 'catalog')}`,
       image_link: `${siteUrl}/media/ads/${s.slug}-1x1.jpg`,
-      brand: 'Qelvion Technologies',
+      brand: 'Qoda Technologies',
       product_type: `Software development services > ${s.name}`,
       'video[0].url': videoFile && adAsset(videoFile) ? `${siteUrl}/media/ads/${videoFile}` : '',
       custom_label_0: market === 'KE' ? 'Kenya' : 'International',
@@ -52,7 +52,7 @@ export function adRows({ market = 'KE', siteUrl }) {
     const v = demo ? videoTag(demo, market) : null;
     const variant = c.lp === 'business-website' ? (market === 'KE' ? '?v=kenya' : '?v=us') : '';
     return {
-      'Campaign Name': `Qelvion | ${market === 'KE' ? 'Kenya' : 'International'} | Leads`,
+      'Campaign Name': `Qoda | ${market === 'KE' ? 'Kenya' : 'International'} | Leads`,
       'Ad Set Name': `${s.name} | ${countries}`,
       'Ad Name': `${s.slug} | ${demo ? 'demo video' : 'image'} | ${market}`,
       Body: copy.primary,

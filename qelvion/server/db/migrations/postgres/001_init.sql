@@ -1,4 +1,4 @@
--- Qelvion Technologies — initial schema (PostgreSQL / DigitalOcean Managed PostgreSQL)
+-- Qoda Technologies — initial schema (PostgreSQL / DigitalOcean Managed PostgreSQL)
 
 CREATE TABLE IF NOT EXISTS admin_users (
   id            TEXT PRIMARY KEY,

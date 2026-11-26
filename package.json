@@ -1,8 +1,8 @@
 {
-  "name": "qelvion-technologies",
+  "name": "qoda-technologies",
   "version": "1.0.0",
   "private": true,
-  "description": "Qelvion Technologies \u2014 marketing site, Demo Lab, lead management and payment integrations.",
+  "description": "Qoda Technologies \u2014 marketing site, Demo Lab, lead management and payment integrations.",
   "type": "module",
   "engines": {
     "node": ">=22.5.0"

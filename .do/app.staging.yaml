@@ -1,14 +1,14 @@
 # DigitalOcean App Platform — STAGING spec (separate app + database, deploys from the "staging" branch)
 # doctl apps create --spec .do/app.staging.yaml
-name: qelvion-staging
+name: qoda-staging
 region: fra
 domains:
-  - domain: staging.qelvion.com
+  - domain: staging.qodatec.com
     type: PRIMARY
 services:
   - name: web
     github:
-      repo: Biss1996/qelvion
+      repo: YOUR_GITHUB_USER/qelvion
       branch: staging
       deploy_on_push: true
     environment_slug: node-js
@@ -22,8 +22,8 @@ services:
     envs:
       - { key: NODE_ENV, value: production, scope: RUN_AND_BUILD_TIME }
       - { key: PORT, value: "8080", scope: RUN_TIME }
-      - { key: SITE_URL, value: https://staging.qelvion.com, scope: RUN_TIME }
-      - { key: PUBLIC_API_URL, value: https://staging.qelvion.com, scope: RUN_TIME }
+      - { key: SITE_URL, value: https://staging.qodatec.com, scope: RUN_TIME }
+      - { key: PUBLIC_API_URL, value: https://staging.qodatec.com, scope: RUN_TIME }
       - { key: DATABASE_URL, value: "${db.DATABASE_URL}", scope: RUN_TIME }
       - { key: DATABASE_CA_CERT, value: "${db.CA_CERT}", scope: RUN_TIME }
       - { key: DATABASE_SSL, value: require, scope: RUN_TIME }
@@ -35,7 +35,7 @@ services:
       - { key: DARAJA_ENV, value: sandbox, scope: RUN_TIME }
       - { key: TRACKING_DRY_RUN, value: "true", scope: RUN_TIME }
       - { key: NOINDEX, value: "true", scope: RUN_TIME }
-      - { key: VITE_SITE_URL, value: https://staging.qelvion.com, scope: BUILD_TIME }
+      - { key: VITE_SITE_URL, value: https://staging.qodatec.com, scope: BUILD_TIME }
 databases:
   - name: db
     engine: PG

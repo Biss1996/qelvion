@@ -19,18 +19,18 @@ const org = () => ({ '@context': 'https://schema.org', '@type': 'Organization', 
 export function routeMeta(pathname) {
   const p = pathname.replace(/\/+$/, '') || '/';
   const seg = p.split('/').filter(Boolean);
-  const DEF = { title: null, description: 'Qelvion Technologies designs and builds websites, custom software, SaaS products, mobile apps, business automation and M-Pesa payment integrations for businesses in Kenya and worldwide.', jsonLd: [org()], status: 200 };
+  const DEF = { title: null, description: 'Qoda Technologies designs and builds websites, custom software, SaaS products, mobile apps, business automation and M-Pesa payment integrations for businesses in Kenya and worldwide.', jsonLd: [org()], status: 200 };
   if (p === '/') return { ...DEF, jsonLd: [org(), { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url }] };
-  if (p === '/services') return { title: 'Software Development Services', description: 'Websites, e-commerce, custom web applications, SaaS, mobile apps, automation, APIs, M-Pesa payments, ERP/CRM and maintenance — delivered by Qelvion Technologies.', jsonLd: [crumbs([['Home', '/'], ['Services', '/services']])] };
+  if (p === '/services') return { title: 'Software Development Services', description: 'Websites, e-commerce, custom web applications, SaaS, mobile apps, automation, APIs, M-Pesa payments, ERP/CRM and maintenance — delivered by Qoda Technologies.', jsonLd: [crumbs([['Home', '/'], ['Services', '/services']])] };
   if (seg[0] === 'services' && seg.length === 2) {
     const s = serviceBySlug[seg[1]]; if (!s) return notFound();
     return { title: s.seoTitle, description: s.seoDescription, jsonLd: [crumbs([['Home', '/'], ['Services', '/services'], [s.name, p]]), faq(s.faqs), { '@context': 'https://schema.org', '@type': 'Service', name: s.name, description: s.intro, provider: { '@type': 'Organization', name: site.name, url: site.url } }] };
   }
-  if (p === '/demos') return { title: 'Demo Lab — Interactive Software Demos', description: 'Try six working applications built by Qelvion Technologies: e-commerce with M-Pesa checkout, ERP/CRM, SaaS, mobile app, workflow automation and a corporate website.', jsonLd: [crumbs([['Home', '/'], ['Demo Lab', '/demos']])] };
+  if (p === '/demos') return { title: 'Demo Lab — Interactive Software Demos', description: 'Try six working applications built by Qoda Technologies: e-commerce with M-Pesa checkout, ERP/CRM, SaaS, mobile app, workflow automation and a corporate website.', jsonLd: [crumbs([['Home', '/'], ['Demo Lab', '/demos']])] };
   if (seg[0] === 'demos' && seg.length >= 2) {
     const d = demoBySlug[seg[1]]; if (!d || seg.length > 3 || (seg[2] && seg[2] !== 'app')) return notFound();
     if (seg[2] === 'app') return { title: `${d.name} — Live Demo`, description: d.tagline, noindex: true };
-    return { title: `${d.name} — ${d.category} Demo`, description: `${d.tagline} Try the interactive ${d.name} demo by Qelvion Technologies.`, jsonLd: [crumbs([['Home', '/'], ['Demo Lab', '/demos'], [d.name, p]])] };
+    return { title: `${d.name} — ${d.category} Demo`, description: `${d.tagline} Try the interactive ${d.name} demo by Qoda Technologies.`, jsonLd: [crumbs([['Home', '/'], ['Demo Lab', '/demos'], [d.name, p]])] };
   }
   if (p === '/mpesa-integration') return { title: 'M-Pesa Integration Services — STK Push & Daraja API', description: 'M-Pesa STK Push and Safaricom Daraja API integration for Kenyan businesses: callback verification, reconciliation, receipts, PayHero and HashPay support.', jsonLd: [crumbs([['Home', '/'], ['M-Pesa Integration', p]]), faq(serviceBySlug['payment-integration'].faqs)] };
   if (seg[0] === 'solutions' && seg.length === 2) {
@@ -39,21 +39,21 @@ export function routeMeta(pathname) {
   }
   if (seg[0] === 'lp' && seg.length === 2) { const c = campaignBySlug[seg[1]]; return c ? { title: c.headline, description: c.sub, noindex: true } : notFound(); }
   const statics = {
-    '/about': ['About Qelvion Technologies', site.description],
-    '/contact': ['Contact Us — Request a Free Consultation', 'Talk to Qelvion Technologies about your website, software, app, automation or M-Pesa integration project.'],
-    '/privacy': ['Privacy Policy', 'How Qelvion Technologies collects, uses and protects personal data.'],
-    '/terms': ['Terms and Conditions', 'Terms governing the use of qelvion.com and the Qelvion Demo Lab.'],
+    '/about': ['About Qoda Technologies', site.description],
+    '/contact': ['Contact Us — Request a Free Consultation', 'Talk to Qoda Technologies about your website, software, app, automation or M-Pesa integration project.'],
+    '/privacy': ['Privacy Policy', 'How Qoda Technologies collects, uses and protects personal data.'],
+    '/terms': ['Terms and Conditions', 'Terms governing the use of qoda.com and the Qoda Demo Lab.'],
   };
   if (statics[p]) return { title: statics[p][0], description: statics[p][1] };
   if (p === '/thank-you') return { title: 'Thank you', description: 'Enquiry received.', noindex: true };
-  if (seg[0] === 'admin') return { title: 'Admin', description: 'Qelvion administration', noindex: true };
+  if (seg[0] === 'admin') return { title: 'Admin', description: 'Qoda administration', noindex: true };
   return notFound();
 }
 const notFound = () => ({ title: 'Page not found', description: 'The page you were looking for could not be found.', noindex: true, status: 404 });
 
 export function renderHead(pathname) {
   const m = routeMeta(pathname);
-  const title = m.title ? `${m.title} | Qelvion Technologies` : 'Qelvion Technologies — Technology Beyond Expectations';
+  const title = m.title ? `${m.title} | Qoda Technologies` : 'Qoda Technologies — Technology Beyond Expectations';
   const url = BASE() + (pathname === '/' ? '/' : pathname.replace(/\/+$/, ''));
   const img = `${BASE()}/brand/og-default.png`;
   const tags = [
@@ -62,7 +62,7 @@ export function renderHead(pathname) {
     `<meta name="robots" content="${m.noindex ? 'noindex, nofollow' : 'index, follow'}" />`,
     `<link rel="canonical" href="${esc(url)}" />`,
     `<meta property="og:type" content="website" />`,
-    `<meta property="og:site_name" content="Qelvion Technologies" />`,
+    `<meta property="og:site_name" content="Qoda Technologies" />`,
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(m.description)}" />`,
     `<meta property="og:url" content="${esc(url)}" />`,

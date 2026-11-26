@@ -7,7 +7,7 @@ import { PageHero, SectionHeading, CTABand } from '../components/ui.jsx';
 
 export default function About() {
   const ref = useReveal();
-  useSeo({ title: 'About Qelvion Technologies', description: site.description, path: '/about', jsonLd: breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]) });
+  useSeo({ title: 'About Qoda Technologies', description: site.description, path: '/about', jsonLd: breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]) });
   return (
     <div ref={ref}>
       <PageHero crumbs={[{ name: 'Home', path: '/' }, { name: 'About', path: '/about' }]} eyebrow="About us" title="A technology partner, not just a vendor" intro={site.description} />
@@ -16,7 +16,7 @@ export default function About() {
           <div>
             <SectionHeading eyebrow="Our mission" title="Technology Beyond Expectations." />
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-slate-600">
-              <p>We started Qelvion to give growing businesses access to the kind of engineering, design and product thinking usually reserved for large enterprises — delivered with honesty and care.</p>
+              <p>We started Qoda to give growing businesses access to the kind of engineering, design and product thinking usually reserved for large enterprises — delivered with honesty and care.</p>
               <p>Based in Nairobi, we serve clients across Kenya and East Africa as well as the United States, the United Kingdom, Canada and other international markets. We understand local realities like M-Pesa, mobile data costs and data-protection law, and we build to international standards of security, accessibility and maintainability.</p>
               <p>We prefer to prove capability rather than claim it — which is why our Demo Lab exists.</p>
             </div>

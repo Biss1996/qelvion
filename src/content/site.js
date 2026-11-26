@@ -1,12 +1,12 @@
 export const site = {
-  name: 'Qelvion Technologies',
-  shortName: 'Qelvion',
-  domain: 'qelvion.com',
-  url: 'https://qelvion.com',
+  name: 'Qoda Technologies',
+  shortName: 'Qoda',
+  domain: 'qodatec.com',
+  url: 'https://qodatec.com',
   tagline: 'Technology Beyond Expectations.',
   description:
-    'Qelvion Technologies is an international technology and software engineering company that designs, develops and delivers digital products, intelligent business systems and custom software that help businesses innovate, automate operations and grow.',
-  email: 'hello@qelvion.com',
+    'Qoda Technologies is an international technology and software engineering company that designs, develops and delivers digital products, intelligent business systems and custom software that help businesses innovate, automate operations and grow.',
+  email: 'hello@qodatec.com',
   location: 'Nairobi, Kenya',
   markets: ['Kenya & East Africa', 'United States', 'United Kingdom', 'Canada', 'International'],
   hours: 'Mon–Fri, 8:00–18:00 EAT (UTC+3)',
@@ -31,7 +31,7 @@ export const countries = [
   { code: 'OTHER', name: 'Other country', currency: 'USD' },
 ];
 
-// Budget ranges the CLIENT selects — these are not Qelvion prices.
+// Budget ranges the CLIENT selects — these are not Qoda prices.
 export const budgets = {
   KES: ['Under KES 100,000', 'KES 100,000 – 300,000', 'KES 300,000 – 750,000', 'KES 750,000 – 2,000,000', 'Above KES 2,000,000', 'Not sure yet'],
   USD: ['Under $2,500', '$2,500 – $7,500', '$7,500 – $20,000', '$20,000 – $50,000', 'Above $50,000', 'Not sure yet'],

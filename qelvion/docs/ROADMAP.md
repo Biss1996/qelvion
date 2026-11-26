@@ -16,6 +16,6 @@
 1. **Real portfolio:** as you complete client work (with permission), add case studies — real projects, real outcomes.
 2. **Booking:** connect a scheduling tool (e.g. Cal.com) to the thank-you page so leads can book the consultation immediately; fire `consultation_booked` from its webhook.
 3. **Lead nurturing:** a worker that sends a follow-up email/WhatsApp template 24h after an enquiry if status is still *new*.
-4. **Native Android build** of the Qelvion Mobile concept (Kotlin/Jetpack Compose or React Native) to publish on Google Play as a showcase.
+4. **Native Android build** of the Qoda Mobile concept (Kotlin/Jetpack Compose or React Native) to publish on Google Play as a showcase.
 5. **Blog / guides** targeting search terms like "M-Pesa integration cost Kenya" and "custom ERP for distributors" to grow organic traffic.
 6. **Redis-backed rate limiting** when you run more than one app instance.

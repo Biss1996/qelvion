@@ -7,7 +7,7 @@ import { api } from '../lib/api.js';
  * initiate → pending → provider callback (simulated) → server verification → paid/failed.
  * No money moves: demo payments always use the "simulated" provider on the server.
  */
-export default function MpesaSimulator({ amount, reference, description = 'Demo payment', onResult, compact = false, merchant = 'QELVION DEMO' }) {
+export default function MpesaSimulator({ amount, reference, description = 'Demo payment', onResult, compact = false, merchant = 'QODA DEMO' }) {
   const [phone, setPhone] = useState('0712345678');
   const [state, setState] = useState('idle'); // idle | sending | pending | paid | failed
   const [tx, setTx] = useState(null);

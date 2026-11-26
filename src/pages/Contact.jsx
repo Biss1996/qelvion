@@ -9,7 +9,7 @@ import { PageHero } from '../components/ui.jsx';
 
 export default function Contact() {
   const q = useQuery();
-  useSeo({ title: 'Contact Us — Request a Free Consultation', description: 'Talk to Qelvion Technologies about your website, software, app, automation or M-Pesa integration project. Free consultation and written proposal.', path: '/contact', jsonLd: breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }]) });
+  useSeo({ title: 'Contact Us — Request a Free Consultation', description: 'Talk to Qoda Technologies about your website, software, app, automation or M-Pesa integration project. Free consultation and written proposal.', path: '/contact', jsonLd: breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }]) });
   return (
     <div>
       <PageHero crumbs={[{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }]} eyebrow="Contact" title="Let’s talk about your project" intro="Fill in the form and we’ll set up a free consultation. Prefer to chat? WhatsApp us directly." />

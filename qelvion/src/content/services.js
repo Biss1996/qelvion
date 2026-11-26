@@ -42,7 +42,7 @@ export const services = [
     ],
     related: ['ecommerce-development', 'maintenance-support', 'custom-web-applications'],
     seoTitle: 'Professional Website Development for Businesses',
-    seoDescription: 'Fast, mobile-first, SEO-ready company websites with lead capture, WhatsApp and conversion tracking. Built by Qelvion Technologies for Kenya and international markets.',
+    seoDescription: 'Fast, mobile-first, SEO-ready company websites with lead capture, WhatsApp and conversion tracking. Built by Qoda Technologies for Kenya and international markets.',
   },
   {
     slug: 'ecommerce-development',
@@ -84,7 +84,7 @@ export const services = [
     ],
     related: ['payment-integration', 'business-management-systems', 'website-development'],
     seoTitle: 'E-commerce Development with M-Pesa & Card Payments',
-    seoDescription: 'Custom online stores with M-Pesa STK Push, card payments, inventory and order management. See a working e-commerce demo from Qelvion Technologies.',
+    seoDescription: 'Custom online stores with M-Pesa STK Push, card payments, inventory and order management. See a working e-commerce demo from Qoda Technologies.',
   },
   {
     slug: 'custom-web-applications',
@@ -126,7 +126,7 @@ export const services = [
     ],
     related: ['business-management-systems', 'business-automation', 'api-integrations'],
     seoTitle: 'Custom Web Application & Software Development',
-    seoDescription: 'Custom web applications, portals and dashboards built around your workflows, with role-based access, reporting and integrations. Qelvion Technologies.',
+    seoDescription: 'Custom web applications, portals and dashboards built around your workflows, with role-based access, reporting and integrations. Qoda Technologies.',
   },
   {
     slug: 'saas-development',
@@ -168,7 +168,7 @@ export const services = [
     ],
     related: ['custom-web-applications', 'payment-integration', 'mobile-app-development'],
     seoTitle: 'SaaS Development Company — Build & Launch Your SaaS',
-    seoDescription: 'SaaS product development: multi-tenant architecture, subscriptions, onboarding and analytics. Try the TaskPilot SaaS demo by Qelvion Technologies.',
+    seoDescription: 'SaaS product development: multi-tenant architecture, subscriptions, onboarding and analytics. Try the TaskPilot SaaS demo by Qoda Technologies.',
   },
   {
     slug: 'mobile-app-development',
@@ -210,7 +210,7 @@ export const services = [
     ],
     related: ['api-integrations', 'saas-development', 'payment-integration'],
     seoTitle: 'Android & Mobile App Development',
-    seoDescription: 'Android and cross-platform mobile app development with secure APIs, push notifications, M-Pesa payments and offline support. Qelvion Technologies.',
+    seoDescription: 'Android and cross-platform mobile app development with secure APIs, push notifications, M-Pesa payments and offline support. Qoda Technologies.',
   },
   {
     slug: 'business-automation',
@@ -252,7 +252,7 @@ export const services = [
     ],
     related: ['api-integrations', 'business-management-systems', 'custom-web-applications'],
     seoTitle: 'Business Automation & Workflow Solutions',
-    seoDescription: 'Automate orders, invoices, notifications, approvals and reconciliation with reliable workflow systems. See the FlowSync automation demo by Qelvion Technologies.',
+    seoDescription: 'Automate orders, invoices, notifications, approvals and reconciliation with reliable workflow systems. See the FlowSync automation demo by Qoda Technologies.',
   },
   {
     slug: 'api-integrations',
@@ -294,7 +294,7 @@ export const services = [
     ],
     related: ['payment-integration', 'business-automation', 'custom-web-applications'],
     seoTitle: 'API Development & Third-Party Integration Services',
-    seoDescription: 'REST API development, webhooks and third-party integrations for payments, messaging, accounting and logistics. Qelvion Technologies.',
+    seoDescription: 'REST API development, webhooks and third-party integrations for payments, messaging, accounting and logistics. Qoda Technologies.',
   },
   {
     slug: 'payment-integration',
@@ -336,7 +336,7 @@ export const services = [
     ],
     related: ['ecommerce-development', 'api-integrations', 'saas-development'],
     seoTitle: 'M-Pesa & Payment Gateway Integration Services',
-    seoDescription: 'M-Pesa STK Push, Safaricom Daraja, PayHero and card payment integration with server-side verification and reconciliation. Qelvion Technologies, Kenya.',
+    seoDescription: 'M-Pesa STK Push, Safaricom Daraja, PayHero and card payment integration with server-side verification and reconciliation. Qoda Technologies, Kenya.',
   },
   {
     slug: 'business-management-systems',
@@ -378,7 +378,7 @@ export const services = [
     ],
     related: ['custom-web-applications', 'business-automation', 'payment-integration'],
     seoTitle: 'Business Management Systems, ERP & CRM Development',
-    seoDescription: 'Custom ERP and CRM systems for customers, inventory, sales, invoicing, expenses and reports. Try the Qelvion Business Suite demo.',
+    seoDescription: 'Custom ERP and CRM systems for customers, inventory, sales, invoicing, expenses and reports. Try the Qoda Business Suite demo.',
   },
   {
     slug: 'maintenance-support',
@@ -420,7 +420,7 @@ export const services = [
     ],
     related: ['website-development', 'custom-web-applications', 'api-integrations'],
     seoTitle: 'Website & Software Maintenance and Support',
-    seoDescription: 'Monitoring, security updates, backups and performance optimisation for websites, apps and integrations. Qelvion Technologies support plans.',
+    seoDescription: 'Monitoring, security updates, backups and performance optimisation for websites, apps and integrations. Qoda Technologies support plans.',
   },
 ];
 

@@ -41,7 +41,7 @@ export function createApp() {
       res.send(html);
     });
   } else {
-    app.get('/', (req, res) => res.type('text').send('Qelvion API is running. In development open http://localhost:5173 (Vite). For production run `npm run build` first.'));
+    app.get('/', (req, res) => res.type('text').send('Qoda API is running. In development open http://localhost:5173 (Vite). For production run `npm run build` first.'));
   }
 
   // ---- Errors

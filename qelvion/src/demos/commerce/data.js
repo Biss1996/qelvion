@@ -1,4 +1,4 @@
-// Fictional catalogue for the "Kito Market" storefront (powered by Qelvion Commerce).
+// Fictional catalogue for the "Kito Market" storefront (powered by Qoda Commerce).
 export const CATEGORIES = ['All', 'Audio', 'Wearables', 'Computing', 'Home', 'Fashion', 'Coffee & Tea'];
 
 export const ZONES = [

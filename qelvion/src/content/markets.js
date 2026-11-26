@@ -39,7 +39,7 @@ export const markets = [
       { q: 'Do you register domains like .co.ke?', a: 'We can guide you through registering .co.ke or .com domains in your business name so you remain the owner.' },
     ],
     seoTitle: 'Website Development in Kenya — Fast, Mobile-First Websites',
-    seoDescription: 'Website development for Kenyan businesses: fast on mobile data, local SEO, WhatsApp and M-Pesa ready, Data Protection Act aware. Qelvion Technologies.',
+    seoDescription: 'Website development for Kenyan businesses: fast on mobile data, local SEO, WhatsApp and M-Pesa ready, Data Protection Act aware. Qoda Technologies.',
   },
   {
     slug: 'ecommerce-development-kenya',

@@ -99,7 +99,7 @@ router.get('/leads.csv', editor, async (req, res) => {
   const cell = (x) => { const s = x == null ? '' : x instanceof Date ? x.toISOString() : String(x); const safe = /^[=+\-@]/.test(s) ? `'${s}` : s; return `"${safe.replace(/"/g, '""')}"`; };
   await audit(req, 'leads.export', { meta: { count: rows.length } });
   res.setHeader('Content-Type', 'text/csv; charset=utf-8');
-  res.setHeader('Content-Disposition', `attachment; filename="qelvion-leads-${new Date().toISOString().slice(0, 10)}.csv"`);
+  res.setHeader('Content-Disposition', `attachment; filename="qoda-leads-${new Date().toISOString().slice(0, 10)}.csv"`);
   res.send([cols.join(','), ...rows.map((r) => cols.map((c) => cell(r[c])).join(','))].join('\n'));
 });
 

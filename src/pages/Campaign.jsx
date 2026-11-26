@@ -33,7 +33,7 @@ export default function CampaignPage({ slug }) {
         <div className="pointer-events-none absolute -top-32 right-0 h-[420px] w-[620px] rounded-full bg-electric/25 blur-[120px]" />
         <div className="container-q relative flex h-[72px] items-center justify-between">
           <Logo />
-          <WhatsAppLink location="lp_header" message={`Hello Qelvion, I saw your ad about ${svc.name}.`} className="btn-ghost !py-2 text-sm">WhatsApp us</WhatsAppLink>
+          <WhatsAppLink location="lp_header" message={`Hello Qoda, I saw your ad about ${svc.name}.`} className="btn-ghost !py-2 text-sm">WhatsApp us</WhatsAppLink>
         </div>
         <div className="container-q relative mt-8 grid gap-10 lg:mt-14 lg:grid-cols-[1.1fr_1fr]">
           <div className="animate-fade-up">
@@ -64,7 +64,7 @@ export default function CampaignPage({ slug }) {
 
       <section className="py-16">
         <div className="container-q">
-          <h2 className="text-center text-3xl font-bold">Why businesses choose Qelvion</h2>
+          <h2 className="text-center text-3xl font-bold">Why businesses choose Qoda</h2>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {principles.map((p) => <div key={p.t} className="card p-6"><h3 className="font-semibold">{p.t}</h3><p className="mt-2 text-sm text-slate-600">{p.d}</p></div>)}
           </div>
@@ -83,7 +83,7 @@ export default function CampaignPage({ slug }) {
         </div>
       </section>
       <footer className="border-t border-ink/8 py-6 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} Qelvion Technologies · <Link to="/privacy" className="underline">Privacy</Link> · <Link to="/terms" className="underline">Terms</Link> · <Link to="/" className="underline">qelvion.com</Link>
+        © {new Date().getFullYear()} Qoda Technologies · <Link to="/privacy" className="underline">Privacy</Link> · <Link to="/terms" className="underline">Terms</Link> · <Link to="/" className="underline">qodatec.com</Link>
       </footer>
     </div>
   );

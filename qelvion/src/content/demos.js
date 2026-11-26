@@ -1,7 +1,7 @@
 export const demos = [
   {
     slug: 'commerce',
-    name: 'Qelvion Commerce',
+    name: 'Qoda Commerce',
     tagline: 'E-commerce with M-Pesa checkout, accounts, orders and inventory.',
     category: 'E-commerce',
     service: 'ecommerce-development',
@@ -21,7 +21,7 @@ export const demos = [
   },
   {
     slug: 'suite',
-    name: 'Qelvion Business Suite',
+    name: 'Qoda Business Suite',
     tagline: 'Business management: customers, inventory, sales, invoices and reports.',
     category: 'ERP / CRM',
     service: 'business-management-systems',
@@ -41,7 +41,7 @@ export const demos = [
   },
   {
     slug: 'mobile',
-    name: 'Qelvion Mobile',
+    name: 'Qoda Mobile',
     tagline: 'Android app concept: wallet, rewards, shop and notifications.',
     category: 'Mobile app',
     service: 'mobile-app-development',

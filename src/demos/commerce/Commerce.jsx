@@ -8,7 +8,7 @@ import { useStored, cx } from '../../lib/hooks.js';
 import { demoKey, useDemo } from '../DemoRunner.jsx';
 import MpesaSimulator from '../../components/MpesaSimulator.jsx';
 import CardCheckout from '../../components/CardCheckout.jsx';
-import { CATEGORIES, ZONES_KE, ZONES_INTL, seedProducts, seedOrders } from './data.js';
+import { CATEGORIES, ZONES_KE, ZONES_INTL, seedProducts, seedOrders, SHOP_PHOTOS } from './data.js';
 
 /** Region-aware money helpers: product prices use retail price points (.99) in USD. */
 function useM() {
@@ -25,13 +25,20 @@ function useM() {
 const ICONS = { headphones: LuHeadphones, speaker: LuSpeaker, watch: LuWatch, laptop: LuLaptop, keyboard: LuKeyboard, mouse: LuMouse, lamp: LuLamp, shirt: LuShirt, backpack: LuBackpack, coffee: LuCoffee, leaf: LuLeaf, camera: LuCamera, gamepad: LuGamepad2, sun: LuSun };
 const K = (k) => demoKey('commerce', k);
 
+// Product artwork. Shows a real photo from /media/shop/<id>.jpg (or product.photo) when the file exists,
+// and falls back to the branded illustration if it's missing or fails to load. Drop real product photos
+// into public/media/shop/ named <product-id>.jpg (see that folder's README) to make the store photographic.
 function Art({ product, className = '' }) {
   const I = ICONS[product.icon] || LuPackage;
   const h = product.hue;
+  const [photoOk, setPhotoOk] = useState(true);
+  // A per-product photo URL always wins; otherwise use the drop-in file only when SHOP_PHOTOS is on.
+  const src = product.photo || (SHOP_PHOTOS ? `/media/shop/${product.id}.jpg` : null);
   return (
     <div className={cx('relative grid place-items-center overflow-hidden', className)} style={{ background: `radial-gradient(120% 120% at 20% 10%, hsl(${h} 90% 96%), hsl(${h} 70% 86%) 60%, hsl(${(h + 30) % 360} 60% 78%))` }}>
       <div className="absolute -bottom-8 -right-8 h-32 w-32 rounded-full" style={{ background: `hsl(${h} 70% 70% / .35)` }} />
       <I className="relative h-1/3 w-1/3 drop-shadow-sm" style={{ color: `hsl(${h} 55% 32%)` }} strokeWidth={1.4} />
+      {src && photoOk && <img src={src} alt={product.name} loading="lazy" onError={() => setPhotoOk(false)} className="absolute inset-0 h-full w-full object-cover" />}
     </div>
   );
 }

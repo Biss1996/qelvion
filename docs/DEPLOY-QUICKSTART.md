@@ -9,13 +9,13 @@ cd ~/development/code/se-prep/private/qelvion
 
 # 1. Make sure Git knows who you are (once per machine)
 git config --global user.name  "Your Name"
-git config --global user.email "you@qelvion.com"
+git config --global user.email "you@qodatec.com"
 
 # 2. Start the repo and make the first commit
 git init
 git add .
 git status            # CHECK: .env must NOT be listed. node_modules/, dist/, data/ must NOT be listed.
-git commit -m "Qelvion Technologies platform"
+git commit -m "Qoda Technologies platform"
 git branch -M main
 ```
 
@@ -76,13 +76,13 @@ Leave `PAYMENT_PROVIDER=simulated` until your M-Pesa credentials are tested (see
 
 ### D. Domain, then deploy
 
-- **App → Settings → Domains → Add** `qelvion.com` and `www.qelvion.com`, then point your domain's DNS as DigitalOcean shows. HTTPS is automatic.
+- **App → Settings → Domains → Add** `qodatec.com` and `www.qodatec.com`, then point your domain's DNS as DigitalOcean shows. HTTPS is automatic.
 - Every `git push` to `main` now redeploys production automatically.
 
 ### E. Check it
 
 ```bash
-curl https://qelvion.com/api/health      # {"ok":true,...}
+curl https://qodatec.com/api/health      # {"ok":true,...}
 ```
 
 Then walk `docs/LAUNCH-CHECKLIST.md`.

@@ -1,4 +1,4 @@
--- Qelvion Technologies — initial schema (embedded SQLite for zero-setup local development).
+-- Qoda Technologies — initial schema (embedded SQLite for zero-setup local development).
 -- Mirrors migrations/postgres/001_init.sql. Production uses PostgreSQL.
 
 CREATE TABLE IF NOT EXISTS admin_users (

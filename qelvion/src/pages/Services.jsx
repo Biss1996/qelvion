@@ -16,7 +16,7 @@ export function ServicesIndex() {
   const ref = useReveal();
   useSeo({
     title: 'Software Development Services',
-    description: 'Websites, e-commerce, custom web applications, SaaS, mobile apps, automation, APIs, M-Pesa payments, ERP/CRM and maintenance — delivered by Qelvion Technologies.',
+    description: 'Websites, e-commerce, custom web applications, SaaS, mobile apps, automation, APIs, M-Pesa payments, ERP/CRM and maintenance — delivered by Qoda Technologies.',
     path: '/services',
     jsonLd: breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Services', path: '/services' }]),
   });

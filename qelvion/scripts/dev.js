@@ -23,7 +23,7 @@ const procs = [
   return p;
 });
 
-console.log('\n  Qelvion dev servers starting…\n  → Website:  http://localhost:5173\n  → Admin:    http://localhost:5173/admin\n  → API:      http://localhost:8787/api/health\n');
+console.log('\n  Qoda dev servers starting…\n  → Website:  http://localhost:5173\n  → Admin:    http://localhost:5173/admin\n  → API:      http://localhost:8787/api/health\n');
 
 let stopping = false;
 function shutdown() {

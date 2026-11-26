@@ -12,7 +12,7 @@ function setMeta(attr, key, content) {
 
 export function useSeo({ title, description, path, image = '/brand/og-default.png', jsonLd, noindex = false }) {
   useEffect(() => {
-    const fullTitle = title ? `${title} | Qelvion Technologies` : 'Qelvion Technologies — Technology Beyond Expectations';
+    const fullTitle = title ? `${title} | Qoda Technologies` : 'Qoda Technologies — Technology Beyond Expectations';
     document.title = fullTitle;
     const url = env.siteUrl.replace(/\/$/, '') + (path ?? location.pathname);
     const img = image.startsWith('http') ? image : env.siteUrl.replace(/\/$/, '') + image;
@@ -23,7 +23,7 @@ export function useSeo({ title, description, path, image = '/brand/og-default.pn
     setMeta('property', 'og:url', url);
     setMeta('property', 'og:type', 'website');
     setMeta('property', 'og:image', img);
-    setMeta('property', 'og:site_name', 'Qelvion Technologies');
+    setMeta('property', 'og:site_name', 'Qoda Technologies');
     setMeta('name', 'twitter:card', 'summary_large_image');
     setMeta('name', 'twitter:title', fullTitle);
     setMeta('name', 'twitter:description', description);

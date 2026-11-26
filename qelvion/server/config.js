@@ -33,7 +33,7 @@ export const config = {
   databaseUrl: e.DATABASE_URL || '',
   databaseSsl: e.DATABASE_SSL || (e.DATABASE_URL?.includes('ondigitalocean.com') ? 'require' : ''),
   databaseCaCert: e.DATABASE_CA_CERT || '',
-  sqlitePath: e.SQLITE_PATH || path.join(ROOT, 'data', 'qelvion-dev.sqlite'),
+  sqlitePath: e.SQLITE_PATH || path.join(ROOT, 'data', 'qoda-dev.sqlite'),
 
   sessionSecret: e.SESSION_SECRET || '',
   ipHashSalt: e.IP_HASH_SALT || e.SESSION_SECRET || 'dev-salt',
@@ -43,7 +43,7 @@ export const config = {
     adminEmail: e.ADMIN_NOTIFY_EMAIL || e.ADMIN_EMAIL || '',
     webhookUrl: e.ADMIN_WEBHOOK_URL || '',
     resendKey: e.RESEND_API_KEY || '',
-    fromEmail: e.NOTIFY_FROM_EMAIL || 'Qelvion Website <notifications@qelvion.com>',
+    fromEmail: e.NOTIFY_FROM_EMAIL || 'Qoda Website <notifications@qoda.com>',
   },
 
   spaces: {

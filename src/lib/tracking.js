@@ -3,7 +3,7 @@
 //   • dataLayer (GTM) and gtag (GA4 / Google Ads)
 //   • Meta Pixel (browser)       + Meta Conversions API (server, same event_id → deduplicated)
 //   • TikTok Pixel (browser)     + TikTok Events API   (server, same event_id → deduplicated)
-//   • Qelvion first-party event log (/api/events) for verification in the admin dashboard
+//   • Qoda first-party event log (/api/events) for verification in the admin dashboard
 // Pixels load only after the visitor grants consent. No passwords, payment data or form free-text is ever sent.
 import { env } from './env.js';
 import { getConsent, onConsent } from './consent.js';
@@ -144,7 +144,7 @@ export function track(name, params = {}, { eventId = uuid(), skipServer = false 
     const rec = { name, eventId, params: safe, consent: { analytics: !!c.analytics, marketing: !!c.marketing }, loaded: { ...loaded }, at: new Date().toLocaleTimeString() };
     (window.__qEvents = window.__qEvents || []).push(rec);
     window.dispatchEvent(new CustomEvent('q-track', { detail: rec }));
-    console.info('[qelvion:track]', rec);
+    console.info('[qoda:track]', rec);
   }
   return eventId;
 }

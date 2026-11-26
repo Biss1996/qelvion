@@ -11,11 +11,11 @@ The Demo Lab is your strongest sales tool: prospects *use* the kind of system yo
 
 | Prospect | Demo | 60-second story |
 |---|---|---|
-| Shop / brand selling on Instagram or WhatsApp | **Qelvion Commerce** | Search → cart → M-Pesa checkout → order appears in Admin with receipt; stock drops automatically. "No more chasing payments in DMs." |
+| Shop / brand selling on Instagram or WhatsApp | **Qoda Commerce** | Search → cart → M-Pesa checkout → order appears in Admin with receipt; stock drops automatically. "No more chasing payments in DMs." |
 | Construction, engineering, professional services | **ApexBuild** | Projects filter → project detail → three-step quote form → quote inbox. "Your site works as your best salesperson." |
 | Distributor, hardware, retail chain, SME owner | **Business Suite** | Record a sale → stock and revenue update → mark invoice paid via M-Pesa → reports → switch to Cashier to show permissions. |
 | Founder with a product idea, agency | **TaskPilot** | Sign up → move tasks → analytics → upgrade plan with M-Pesa or card. "This is what an MVP with billing looks like." |
-| Fintech, SACCO, retailer wanting an app | **Qelvion Mobile** | Unlock with PIN → send money → redeem rewards; point to the API inspector: "every action is a secure API call." |
+| Fintech, SACCO, retailer wanting an app | **Qoda Mobile** | Unlock with PIN → send money → redeem rewards; point to the API inspector: "every action is a secure API call." |
 | Any business drowning in admin | **FlowSync** | Turn on "low stock" and "email outage", run it: branch, retries, invoice — "this runs every time an order comes in, without staff." |
 | Kenyan business needing payments | **/mpesa-integration** | Run the STK simulation and walk through the server log: acknowledgement ≠ payment; callback verified; receipt stored. |
 

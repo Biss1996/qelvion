@@ -1,1 +1,1 @@
-{ "name": "Qelvion Technologies", "short_name": "Qelvion", "icons": [{ "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }], "theme_color": "#081329", "background_color": "#081329", "display": "standalone", "start_url": "/" }
+{ "name": "Qoda Technologies", "short_name": "Qoda", "icons": [{ "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }], "theme_color": "#081329", "background_color": "#081329", "display": "standalone", "start_url": "/" }

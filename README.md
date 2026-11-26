@@ -1,8 +1,8 @@
-# Qelvion Technologies — Website, Demo Lab & Lead Platform
+# Qoda Technologies — Website, Demo Lab & Lead Platform
 
 **Technology Beyond Expectations.**
 
-A production-ready commercial platform for Qelvion Technologies:
+A production-ready commercial platform for Qoda Technologies:
 
 - **Marketing website** — homepage, 10 service pages, Demo Lab, M-Pesa page, 7 market/solution pages, 7 paid-campaign landing pages, about, contact, legal.
 - **Demo Lab** — six fully interactive demo applications, each with preview videos, reset button, "Build Something Similar" CTA and a pre-filled enquiry form. Every demo has a **Kenya (KES · M-Pesa)** and **International (USD · card)** mode — switch in the demo bar or link with `?region=ke|intl`.
@@ -37,7 +37,7 @@ Open:
 | API health | http://localhost:8787/api/health |
 
 **First admin login.** If you leave `ADMIN_EMAIL` / `ADMIN_PASSWORD` empty in `.env`, a development login is created and printed in the terminal:
-`admin@qelvion.local` / `ChangeMe-Qelvion-2026!` — set your own in `.env` before sharing anything.
+`admin@qelvion.local` / `ChangeMe-Qoda-2026!` — set your own in `.env` before sharing anything.
 
 **Sample enquiries.** `npm run db:seed` adds eight clearly marked `[SAMPLE]` enquiries (all `@example.com`) so the admin dashboard has something to show. Never run it on production.
 

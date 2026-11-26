@@ -46,7 +46,7 @@ export async function ensureFirstAdmin(log = console) {
   let { email, password, name } = config.admin;
   if (!email || !password) {
     if (config.isProd) { log.warn('[auth] No admin user exists. Set ADMIN_EMAIL and ADMIN_PASSWORD and restart to create one.'); return; }
-    email = 'admin@qelvion.local'; password = 'ChangeMe-Qelvion-2026!';
+    email = 'admin@qoda.local'; password = 'ChangeMe-Qoda-2026!';
     log.warn(`[auth] Created development admin ${email} / ${password} — set ADMIN_EMAIL and ADMIN_PASSWORD in .env for your own.`);
   }
   if (password.length < 12) { log.error('[auth] ADMIN_PASSWORD must be at least 12 characters. Admin not created.'); return; }

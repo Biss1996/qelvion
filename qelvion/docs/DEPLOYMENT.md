@@ -5,16 +5,16 @@ All core infrastructure runs on DigitalOcean: **App Platform** (hosting), **Mana
 ## 1. Put the code on GitHub
 
 ```bash
-git init && git add . && git commit -m "Qelvion platform"
+git init && git add . && git commit -m "Qoda platform"
 git branch -M main
-git remote add origin git@github.com:YOUR_GITHUB_USER/qelvion.git
+git remote add origin git@github.com:YOUR_GITHUB_USER/qoda.git
 git push -u origin main
 git checkout -b staging && git push -u origin staging && git checkout main
 ```
 
 ## 2. Create the apps
 
-Edit `.do/app.yaml` and `.do/app.staging.yaml`: replace `YOUR_GITHUB_USER/qelvion` and check the region (`fra` = Frankfurt; `lon` = London; `nyc` = New York).
+Edit `.do/app.yaml` and `.do/app.staging.yaml`: replace `YOUR_GITHUB_USER/qoda` and check the region (`fra` = Frankfurt; `lon` = London; `nyc` = New York).
 
 With the [doctl CLI](https://docs.digitalocean.com/reference/doctl/):
 
@@ -23,7 +23,7 @@ doctl apps create --spec .do/app.staging.yaml
 doctl apps create --spec .do/app.yaml
 ```
 
-Or in the dashboard: **Apps → Create App → GitHub → qelvion**, then **App Spec → Edit** and paste the spec.
+Or in the dashboard: **Apps → Create App → GitHub → qoda**, then **App Spec → Edit** and paste the spec.
 
 Each spec provisions its own PostgreSQL database and injects `DATABASE_URL` and `DATABASE_CA_CERT` automatically. Staging uses a smaller dev database, `NOINDEX=true` (hidden from search engines) and `TRACKING_DRY_RUN=true`.
 
@@ -43,18 +43,18 @@ The server **refuses to start in production** without a strong `SESSION_SECRET` 
 
 ## 4. Spaces (private uploads)
 
-1. **Spaces Object Storage → Create Bucket** (same region), name it e.g. `qelvion-private`, **File Listing: Restricted**.
+1. **Spaces Object Storage → Create Bucket** (same region), name it e.g. `qoda-private`, **File Listing: Restricted**.
 2. **API → Spaces Keys → Generate New Key**; set `SPACES_KEY` / `SPACES_SECRET`.
-3. Bucket **Settings → CORS**: origin `https://qelvion.com`, methods `PUT, GET`, allowed headers `*`, max age `3000`.
+3. Bucket **Settings → CORS**: origin `https://qoda.com`, methods `PUT, GET`, allowed headers `*`, max age `3000`.
 4. Optional: a second public bucket with CDN for large media; set `SPACES_CDN_URL` and move `public/media` there.
 
 When `SPACES_*` are set, the enquiry form automatically shows the attachment field.
 
 ## 5. Domain & HTTPS
 
-App → **Settings → Domains → Add Domain** (`qelvion.com`, `www.qelvion.com`). Either let DigitalOcean manage DNS (point your registrar's nameservers to `ns1/ns2/ns3.digitalocean.com`) or add the CNAME it shows. Certificates are issued and renewed automatically.
+App → **Settings → Domains → Add Domain** (`qoda.com`, `www.qoda.com`). Either let DigitalOcean manage DNS (point your registrar's nameservers to `ns1/ns2/ns3.digitalocean.com`) or add the CNAME it shows. Certificates are issued and renewed automatically.
 
-Professional email (`hello@qelvion.com`): use Google Workspace or Microsoft 365 and add their MX/SPF/DKIM records. Add Resend's DNS records to send notification email from your domain.
+Professional email (`hello@qoda.com`): use Google Workspace or Microsoft 365 and add their MX/SPF/DKIM records. Add Resend's DNS records to send notification email from your domain.
 
 ## 6. Health, logs and monitoring
 
@@ -65,6 +65,6 @@ Professional email (`hello@qelvion.com`): use Google Workspace or Microsoft 365 
 
 ## 7. Release flow
 
-1. Merge to `staging` → auto-deploys to staging.qelvion.com → test (including tracking in dry-run mode and M-Pesa sandbox).
+1. Merge to `staging` → auto-deploys to staging.qoda.com → test (including tracking in dry-run mode and M-Pesa sandbox).
 2. Merge `staging` → `main` → auto-deploys production.
 3. Roll back from **App → Activity → previous deployment → Rollback**.

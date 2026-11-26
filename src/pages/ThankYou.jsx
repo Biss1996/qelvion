@@ -9,7 +9,7 @@ export default function ThankYou() {
   const q = useQuery();
   const ref = q.get('ref');
   const svc = serviceBySlug[q.get('service')];
-  useSeo({ title: 'Thank you — enquiry received', description: 'Your enquiry has been received by Qelvion Technologies.', path: '/thank-you', noindex: true });
+  useSeo({ title: 'Thank you — enquiry received', description: 'Your enquiry has been received by Qoda Technologies.', path: '/thank-you', noindex: true });
   return (
     <section className="relative overflow-hidden bg-midnight pb-24 pt-36 text-white">
       <div className="pointer-events-none absolute inset-0 bg-grid opacity-50" />
@@ -21,7 +21,7 @@ export default function ThankYou() {
         </p>
         {ref && <p className="mt-4 inline-block rounded-xl border border-white/10 bg-white/5 px-4 py-2 font-mono text-sm">Reference: <b className="text-cyan">{ref}</b></p>}
         <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
-          <WhatsAppLink location="thank_you" message={`Hello Qelvion, I just sent an enquiry${ref ? ` (ref ${ref})` : ''}.`} className="btn-cyan !px-6 !py-4">Continue on WhatsApp</WhatsAppLink>
+          <WhatsAppLink location="thank_you" message={`Hello Qoda, I just sent an enquiry${ref ? ` (ref ${ref})` : ''}.`} className="btn-cyan !px-6 !py-4">Continue on WhatsApp</WhatsAppLink>
           <Link to="/demos" className="btn-ghost !px-6 !py-4">Explore Live Demos <LuArrowRight /></Link>
         </div>
         <div className="mt-16 text-left">

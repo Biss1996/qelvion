@@ -23,7 +23,7 @@ export default function Logo({ dark = true, className = '' }) {
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
       <QMark size={34} />
       <span className="leading-none">
-        <span className={`block font-display text-[19px] font-bold tracking-tight ${dark ? 'text-white' : 'text-ink'}`}>Qelvion</span>
+        <span className={`block font-display text-[19px] font-bold tracking-tight ${dark ? 'text-white' : 'text-ink'}`}>Qoda</span>
         <span className={`block text-[9.5px] font-semibold uppercase tracking-[0.32em] ${dark ? 'text-cyan/80' : 'text-electric'}`}>Technologies</span>
       </span>
     </span>

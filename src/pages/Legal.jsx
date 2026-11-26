@@ -17,12 +17,12 @@ function Doc({ children }) {
 }
 
 export function Privacy() {
-  useSeo({ title: 'Privacy Policy', description: 'How Qelvion Technologies collects, uses and protects personal data.', path: '/privacy' });
+  useSeo({ title: 'Privacy Policy', description: 'How Qoda Technologies collects, uses and protects personal data.', path: '/privacy' });
   return (
     <>
       <PageHero title="Privacy Policy" intro={`Last updated ${UPDATED}`} />
       <Doc>
-        <p>Qelvion Technologies (“Qelvion”, “we”, “us”) respects your privacy. This policy explains what personal data we collect through qelvion.com and our demos, why we collect it, and the choices you have. We process personal data in line with Kenya’s Data Protection Act, 2019 and, where applicable, the EU/UK GDPR and US state privacy laws.</p>
+        <p>Qoda Technologies (“Qoda”, “we”, “us”) respects your privacy. This policy explains what personal data we collect through qodatec.com and our demos, why we collect it, and the choices you have. We process personal data in line with Kenya’s Data Protection Act, 2019 and, where applicable, the EU/UK GDPR and US state privacy laws.</p>
         <h2>1. Data we collect</h2>
         <ul>
           <li><b>Enquiry data</b> you submit: name, business email, phone/WhatsApp number, country, the service you are interested in, project description, budget range, preferred contact method and any file you choose to attach.</li>
@@ -49,19 +49,19 @@ export function Privacy() {
         <h2>8. Security</h2>
         <p>We use encryption in transit, access controls, hashed passwords, audit logs and regular backups. Secrets such as payment and API keys are kept server-side only.</p>
         <h2>9. Contact</h2>
-        <p>Qelvion Technologies, Nairobi, Kenya · <a className="text-electric underline" href={`mailto:${env.contactEmail}`}>{env.contactEmail}</a></p>
+        <p>Qoda Technologies, Nairobi, Kenya · <a className="text-electric underline" href={`mailto:${env.contactEmail}`}>{env.contactEmail}</a></p>
       </Doc>
     </>
   );
 }
 
 export function Terms() {
-  useSeo({ title: 'Terms and Conditions', description: 'Terms governing the use of qelvion.com and the Qelvion Demo Lab.', path: '/terms' });
+  useSeo({ title: 'Terms and Conditions', description: 'Terms governing the use of qodatec.com and the Qoda Demo Lab.', path: '/terms' });
   return (
     <>
       <PageHero title="Terms and Conditions" intro={`Last updated ${UPDATED}`} />
       <Doc>
-        <p>These terms govern your use of qelvion.com, including the Demo Lab. By using the site you agree to them. Services we provide to clients are governed by a separate written agreement.</p>
+        <p>These terms govern your use of qodatec.com, including the Demo Lab. By using the site you agree to them. Services we provide to clients are governed by a separate written agreement.</p>
         <h2>1. Website content</h2>
         <p>Content is provided for general information. We do our best to keep it accurate but it does not form an offer. Prices, timelines and deliverables are confirmed only in a written proposal or contract.</p>
         <h2>2. Demo Lab</h2>
@@ -73,7 +73,7 @@ export function Terms() {
         <h2>3. Acceptable use</h2>
         <p>You agree not to misuse the site, attempt to gain unauthorised access, send spam through our forms, or interfere with its operation.</p>
         <h2>4. Intellectual property</h2>
-        <p>The Qelvion name, logo, website design and demo software are owned by Qelvion Technologies. Ownership of work we create for clients is set out in each client agreement.</p>
+        <p>The Qoda name, logo, website design and demo software are owned by Qoda Technologies. Ownership of work we create for clients is set out in each client agreement.</p>
         <h2>5. Liability</h2>
         <p>To the extent permitted by law, we are not liable for losses arising from use of this website or the demos.</p>
         <h2>6. Governing law</h2>

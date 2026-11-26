@@ -13,7 +13,7 @@ export function DemoLab() {
   const ref = useReveal();
   useSeo({
     title: 'Demo Lab — Interactive Software Demos',
-    description: 'Try six working applications built by Qelvion Technologies: e-commerce with M-Pesa checkout, ERP/CRM, SaaS project management, mobile app, workflow automation and a corporate website.',
+    description: 'Try six working applications built by Qoda Technologies: e-commerce with M-Pesa checkout, ERP/CRM, SaaS project management, mobile app, workflow automation and a corporate website.',
     path: '/demos',
     jsonLd: breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Demo Lab', path: '/demos' }]),
   });
@@ -69,7 +69,7 @@ export function DemoDetail({ slug }) {
   const ref = useReveal();
   useSeo({
     title: d ? `${d.name} — ${d.category} Demo` : 'Demo not found',
-    description: d ? `${d.tagline} Try the interactive ${d.name} demo by Qelvion Technologies.` : '',
+    description: d ? `${d.tagline} Try the interactive ${d.name} demo by Qoda Technologies.` : '',
     path: `/demos/${slug}`,
     noindex: !d,
     jsonLd: d ? breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Demo Lab', path: '/demos' }, { name: d.name, path: `/demos/${d.slug}` }]) : null,

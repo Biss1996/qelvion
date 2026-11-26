@@ -5,7 +5,7 @@ All core infrastructure runs on DigitalOcean: **App Platform** (hosting), **Mana
 ## 1. Put the code on GitHub
 
 ```bash
-git init && git add . && git commit -m "Qelvion platform"
+git init && git add . && git commit -m "Qoda platform"
 git branch -M main
 git remote add origin git@github.com:YOUR_GITHUB_USER/qelvion.git
 git push -u origin main
@@ -45,16 +45,16 @@ The server **refuses to start in production** without a strong `SESSION_SECRET` 
 
 1. **Spaces Object Storage → Create Bucket** (same region), name it e.g. `qelvion-private`, **File Listing: Restricted**.
 2. **API → Spaces Keys → Generate New Key**; set `SPACES_KEY` / `SPACES_SECRET`.
-3. Bucket **Settings → CORS**: origin `https://qelvion.com`, methods `PUT, GET`, allowed headers `*`, max age `3000`.
+3. Bucket **Settings → CORS**: origin `https://qodatec.com`, methods `PUT, GET`, allowed headers `*`, max age `3000`.
 4. Optional: a second public bucket with CDN for large media; set `SPACES_CDN_URL` and move `public/media` there.
 
 When `SPACES_*` are set, the enquiry form automatically shows the attachment field.
 
 ## 5. Domain & HTTPS
 
-App → **Settings → Domains → Add Domain** (`qelvion.com`, `www.qelvion.com`). Either let DigitalOcean manage DNS (point your registrar's nameservers to `ns1/ns2/ns3.digitalocean.com`) or add the CNAME it shows. Certificates are issued and renewed automatically.
+App → **Settings → Domains → Add Domain** (`qodatec.com`, `www.qodatec.com`). Either let DigitalOcean manage DNS (point your registrar's nameservers to `ns1/ns2/ns3.digitalocean.com`) or add the CNAME it shows. Certificates are issued and renewed automatically.
 
-Professional email (`hello@qelvion.com`): use Google Workspace or Microsoft 365 and add their MX/SPF/DKIM records. Add Resend's DNS records to send notification email from your domain.
+Professional email (`hello@qodatec.com`): use Google Workspace or Microsoft 365 and add their MX/SPF/DKIM records. Add Resend's DNS records to send notification email from your domain.
 
 ## 6. Health, logs and monitoring
 
@@ -65,6 +65,6 @@ Professional email (`hello@qelvion.com`): use Google Workspace or Microsoft 365 
 
 ## 7. Release flow
 
-1. Merge to `staging` → auto-deploys to staging.qelvion.com → test (including tracking in dry-run mode and M-Pesa sandbox).
+1. Merge to `staging` → auto-deploys to staging.qodatec.com → test (including tracking in dry-run mode and M-Pesa sandbox).
 2. Merge `staging` → `main` → auto-deploys production.
 3. Roll back from **App → Activity → previous deployment → Rollback**.

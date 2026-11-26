@@ -17,14 +17,14 @@ async function main() {
   await ensureFirstAdmin(log);
 
   const app = createApp();
-  const server = app.listen(config.port, () => log.info(`[qelvion] API listening on http://localhost:${config.port} (${config.env})`));
+  const server = app.listen(config.port, () => log.info(`[qoda] API listening on http://localhost:${config.port} (${config.env})`));
 
   // Background housekeeping
   const t1 = setInterval(() => expireStale(5).catch((e) => log.error('[jobs] expireStale', e.message)), 60_000);
   const t2 = setInterval(() => purgeExpiredSessions().catch(() => {}), 3600_000);
 
   const shutdown = (sig) => {
-    log.info(`[qelvion] ${sig} received, shutting down`);
+    log.info(`[qoda] ${sig} received, shutting down`);
     clearInterval(t1); clearInterval(t2);
     server.close(() => process.exit(0));
     setTimeout(() => process.exit(0), 5000).unref();
