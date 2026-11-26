@@ -1,0 +1,43 @@
+# DigitalOcean App Platform — STAGING spec (separate app + database, deploys from the "staging" branch)
+# doctl apps create --spec .do/app.staging.yaml
+name: qelvion-staging
+region: fra
+domains:
+  - domain: staging.qelvion.com
+    type: PRIMARY
+services:
+  - name: web
+    github:
+      repo: YOUR_GITHUB_USER/qelvion
+      branch: staging
+      deploy_on_push: true
+    environment_slug: node-js
+    build_command: npm run build
+    run_command: npm start
+    http_port: 8080
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    instance_count: 1
+    health_check:
+      http_path: /api/health
+    envs:
+      - { key: NODE_ENV, value: production, scope: RUN_AND_BUILD_TIME }
+      - { key: PORT, value: "8080", scope: RUN_TIME }
+      - { key: SITE_URL, value: https://staging.qelvion.com, scope: RUN_TIME }
+      - { key: PUBLIC_API_URL, value: https://staging.qelvion.com, scope: RUN_TIME }
+      - { key: DATABASE_URL, value: "${db.DATABASE_URL}", scope: RUN_TIME }
+      - { key: DATABASE_CA_CERT, value: "${db.CA_CERT}", scope: RUN_TIME }
+      - { key: DATABASE_SSL, value: require, scope: RUN_TIME }
+      - { key: SESSION_SECRET, type: SECRET, scope: RUN_TIME }
+      - { key: ADMIN_EMAIL, scope: RUN_TIME }
+      - { key: ADMIN_PASSWORD, type: SECRET, scope: RUN_TIME }
+      - { key: PAYMENT_PROVIDER, value: simulated, scope: RUN_TIME }
+      - { key: PAYMENT_CALLBACK_SECRET, type: SECRET, scope: RUN_TIME }
+      - { key: DARAJA_ENV, value: sandbox, scope: RUN_TIME }
+      - { key: TRACKING_DRY_RUN, value: "true", scope: RUN_TIME }
+      - { key: NOINDEX, value: "true", scope: RUN_TIME }
+      - { key: VITE_SITE_URL, value: https://staging.qelvion.com, scope: BUILD_TIME }
+databases:
+  - name: db
+    engine: PG
+    version: "16"
+    production: false

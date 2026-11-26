@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #081329;
+  --color-navy: #101c35;
+  --color-navy-2: #16264a;
+  --color-electric: #2583ff;
+  --color-electric-600: #1668db;
+  --color-cyan: #38d5f2;
+  --color-cloud: #f7faff;
+  --color-slate-q: #94a3b8;
+  --color-ink: #101827;
+  --font-display: "Space Grotesk", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 2.2s ease-out infinite;
+  --animate-shimmer: shimmer 2.4s linear infinite;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(56, 213, 242, 0.45); }
+    100% { box-shadow: 0 0 0 14px rgba(56, 213, 242, 0); }
+  }
+  @keyframes shimmer {
+    from { background-position: -200% 0; }
+    to { background-position: 200% 0; }
+  }
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  &:disabled { cursor: not-allowed; opacity: 0.6; }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-cloud text-ink font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 { @apply font-display tracking-tight; }
+  :focus-visible { outline: 2px solid var(--color-cyan); outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: rgba(37, 131, 255, 0.25); }
+  input, select, textarea { font-size: 16px; } /* prevents iOS zoom */
+}
+
+@layer components {
+  .container-q { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .eyebrow { @apply inline-flex items-center gap-2 rounded-full border border-electric/25 bg-electric/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-electric; }
+  .eyebrow-dark { @apply inline-flex items-center gap-2 rounded-full border border-cyan/25 bg-cyan/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-cyan; }
+  .btn-primary { @apply btn bg-electric text-white shadow-lg shadow-electric/25 hover:bg-electric-600 hover:shadow-electric/40; }
+  .btn-cyan { @apply btn bg-cyan text-midnight hover:brightness-105; }
+  .btn-ghost { @apply btn border border-white/15 bg-white/5 text-white hover:bg-white/10; }
+  .btn-outline { @apply btn border border-ink/15 bg-white text-ink hover:border-electric/50 hover:text-electric; }
+  .card { @apply rounded-2xl border border-ink/8 bg-white shadow-[0_1px_2px_rgba(16,24,39,0.04),0_8px_24px_-12px_rgba(16,24,39,0.12)]; }
+  .card-dark { @apply rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur; }
+  .field { @apply w-full rounded-xl border border-ink/15 bg-white px-4 py-3 text-ink placeholder:text-slate-400 transition focus:border-electric focus:ring-4 focus:ring-electric/15 focus:outline-none; }
+  .label { @apply mb-1.5 block text-sm font-medium text-ink/80; }
+  .bg-grid {
+    background-image: linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+  .text-gradient { @apply bg-gradient-to-r from-electric via-sky-400 to-cyan bg-clip-text text-transparent; }
+  .glow { box-shadow: 0 0 0 1px rgba(56, 213, 242, 0.15), 0 20px 60px -20px rgba(37, 131, 255, 0.55); }
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  .skeleton { background: linear-gradient(90deg, #eef2f8 25%, #f7f9fc 50%, #eef2f8 75%); background-size: 200% 100%; @apply animate-shimmer; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { scrollbar-width: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}

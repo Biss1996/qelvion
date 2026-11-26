@@ -1,0 +1,27 @@
+{
+  "_note": "Starting-from prices per service. Leave null to skip a service in that feed. Meta requires a price on every catalog item.",
+  "KES": {
+    "website-development": null,
+    "ecommerce-development": null,
+    "custom-web-applications": null,
+    "saas-development": null,
+    "mobile-app-development": null,
+    "business-automation": null,
+    "api-integrations": null,
+    "payment-integration": null,
+    "business-management-systems": null,
+    "maintenance-support": null
+  },
+  "USD": {
+    "website-development": null,
+    "ecommerce-development": null,
+    "custom-web-applications": null,
+    "saas-development": null,
+    "mobile-app-development": null,
+    "business-automation": null,
+    "api-integrations": null,
+    "payment-integration": null,
+    "business-management-systems": null,
+    "maintenance-support": null
+  }
+}
