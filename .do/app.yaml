@@ -1,7 +1,7 @@
 # DigitalOcean App Platform — PRODUCTION spec
 # Create:  doctl apps create --spec .do/app.yaml
 # Update:  doctl apps update <APP_ID> --spec .do/app.yaml
-# Replace YOUR_GITHUB_USER/qelvion and fill the secret values in the dashboard (Settings → Environment Variables).
+# Replace Biss1996/qelvion and fill the secret values in the dashboard (Settings → Environment Variables).
 name: qelvion-production
 region: fra
 domains:
@@ -12,7 +12,7 @@ domains:
 services:
   - name: web
     github:
-      repo: YOUR_GITHUB_USER/qelvion
+      repo: Biss1996/qelvion
       branch: main
       deploy_on_push: true
     environment_slug: node-js
