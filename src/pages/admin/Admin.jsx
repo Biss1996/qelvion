@@ -538,7 +538,7 @@ function Marketing({ canEdit }) {
     <>
       <H1>Marketing on Meta (Facebook & Instagram)</H1>
       {data && !data.publicUrl && (
-        <p className="mb-5 rounded-xl bg-amber-50 p-4 text-sm text-amber-900">Your site URL is <b>{data.siteUrl}</b>. Meta can only fetch images, videos and links from a public HTTPS address — export the catalog from your live site (https://qodatec.com) or set <code>SITE_URL</code> before uploading it.</p>
+        <p className="mb-5 rounded-xl bg-amber-50 p-4 text-sm text-amber-900">Your site URL is <b>{data.siteUrl}</b>. Meta can only fetch images, videos and links from a public HTTPS address — export the catalog from your live site (https://qodatechnologies.com) or set <code>SITE_URL</code> before uploading it.</p>
       )}
       <div className="grid gap-5 xl:grid-cols-2">
         <Box>

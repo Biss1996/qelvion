@@ -5,9 +5,9 @@
 name: qoda-production
 region: fra
 domains:
-  - domain: qodatec.com
+  - domain: qodatechnologies.com
     type: PRIMARY
-  - domain: www.qodatec.com
+  - domain: www.qodatechnologies.com
     type: ALIAS
 services:
   - name: web
@@ -28,8 +28,8 @@ services:
     envs:
       - { key: NODE_ENV, value: production, scope: RUN_AND_BUILD_TIME }
       - { key: PORT, value: "8080", scope: RUN_TIME }
-      - { key: SITE_URL, value: https://qodatec.com, scope: RUN_TIME }
-      - { key: PUBLIC_API_URL, value: https://qodatec.com, scope: RUN_TIME }
+      - { key: SITE_URL, value: https://qodatechnologies.com, scope: RUN_TIME }
+      - { key: PUBLIC_API_URL, value: https://qodatechnologies.com, scope: RUN_TIME }
       - { key: TRUST_PROXY, value: "true", scope: RUN_TIME }
       - { key: DATABASE_URL, value: "${db.DATABASE_URL}", scope: RUN_TIME }
       - { key: DATABASE_CA_CERT, value: "${db.CA_CERT}", scope: RUN_TIME }
@@ -59,7 +59,7 @@ services:
       - { key: GA4_MEASUREMENT_ID, scope: RUN_TIME }
       - { key: GA4_API_SECRET, type: SECRET, scope: RUN_TIME }
       # Public, build-time browser config
-      - { key: VITE_SITE_URL, value: https://qodatec.com, scope: BUILD_TIME }
+      - { key: VITE_SITE_URL, value: https://qodatechnologies.com, scope: BUILD_TIME }
       - { key: VITE_GTM_ID, scope: BUILD_TIME }
       - { key: VITE_GA4_ID, scope: BUILD_TIME }
       - { key: VITE_GOOGLE_ADS_ID, scope: BUILD_TIME }
@@ -69,7 +69,7 @@ services:
       - { key: VITE_WHATSAPP_KE, scope: BUILD_TIME }
       - { key: VITE_WHATSAPP_INTL, scope: BUILD_TIME }
       - { key: VITE_PHONE_DISPLAY, scope: BUILD_TIME }
-      - { key: VITE_CONTACT_EMAIL, value: hello@qodatec.com, scope: BUILD_TIME }
+      - { key: VITE_CONTACT_EMAIL, value: hello@qodatechnologies.com, scope: BUILD_TIME }
 databases:
   - name: db
     engine: PG

@@ -3,7 +3,7 @@
 name: qoda-staging
 region: fra
 domains:
-  - domain: staging.qodatec.com
+  - domain: staging.qodatechnologies.com
     type: PRIMARY
 services:
   - name: web
@@ -22,8 +22,8 @@ services:
     envs:
       - { key: NODE_ENV, value: production, scope: RUN_AND_BUILD_TIME }
       - { key: PORT, value: "8080", scope: RUN_TIME }
-      - { key: SITE_URL, value: https://staging.qodatec.com, scope: RUN_TIME }
-      - { key: PUBLIC_API_URL, value: https://staging.qodatec.com, scope: RUN_TIME }
+      - { key: SITE_URL, value: https://staging.qodatechnologies.com, scope: RUN_TIME }
+      - { key: PUBLIC_API_URL, value: https://staging.qodatechnologies.com, scope: RUN_TIME }
       - { key: DATABASE_URL, value: "${db.DATABASE_URL}", scope: RUN_TIME }
       - { key: DATABASE_CA_CERT, value: "${db.CA_CERT}", scope: RUN_TIME }
       - { key: DATABASE_SSL, value: require, scope: RUN_TIME }
@@ -35,7 +35,7 @@ services:
       - { key: DARAJA_ENV, value: sandbox, scope: RUN_TIME }
       - { key: TRACKING_DRY_RUN, value: "true", scope: RUN_TIME }
       - { key: NOINDEX, value: "true", scope: RUN_TIME }
-      - { key: VITE_SITE_URL, value: https://staging.qodatec.com, scope: BUILD_TIME }
+      - { key: VITE_SITE_URL, value: https://staging.qodatechnologies.com, scope: BUILD_TIME }
 databases:
   - name: db
     engine: PG

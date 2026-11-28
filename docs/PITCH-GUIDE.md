@@ -12,7 +12,7 @@ Every demo has a **🇰🇪 Kenya / 🌍 Intl** switch in the top bar:
 - **Kenya:** KES prices, M-Pesa STK Push first, Kenyan delivery zones, VAT 16%.
 - **International:** USD prices, card checkout with 3-D Secure (test cards), worldwide shipping, bank transfer, regional SaaS pricing.
 
-It picks the visitor's market automatically from their time zone. To force one when sharing a link, add `?region=ke` or `?region=intl`, e.g. `https://qodatec.com/demos/commerce/app?region=intl` for a US prospect. Preview videos also switch: international visitors see the USD/card recordings.
+It picks the visitor's market automatically from their time zone. To force one when sharing a link, add `?region=ke` or `?region=intl`, e.g. `https://qodatechnologies.com/demos/commerce/app?region=intl` for a US prospect. Preview videos also switch: international visitors see the USD/card recordings.
 
 ## Which demo for which client
 

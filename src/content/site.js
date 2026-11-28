@@ -1,12 +1,12 @@
 export const site = {
   name: 'Qoda Technologies',
   shortName: 'Qoda',
-  domain: 'qodatec.com',
-  url: 'https://qodatec.com',
+  domain: 'qodatechnologies.com',
+  url: 'https://qodatechnologies.com',
   tagline: 'Technology Beyond Expectations.',
   description:
     'Qoda Technologies is an international technology and software engineering company that designs, develops and delivers digital products, intelligent business systems and custom software that help businesses innovate, automate operations and grow.',
-  email: 'hello@qodatec.com',
+  email: 'hello@qodatechnologies.com',
   location: 'Nairobi, Kenya',
   markets: ['Kenya & East Africa', 'United States', 'United Kingdom', 'Canada', 'International'],
   hours: 'Mon–Fri, 8:00–18:00 EAT (UTC+3)',

@@ -2,7 +2,7 @@
 // Export Meta (Facebook/Instagram) marketing files from the terminal — same output as Admin → Marketing.
 //
 //   npm run meta:export                         # writes everything into exports/meta/
-//   npm run meta:export -- --site https://qodatec.com --out ~/Desktop/meta
+//   npm run meta:export -- --site https://qodatechnologies.com --out ~/Desktop/meta
 //   npm run meta:export -- --only ads           # just the ad copy sheets
 //   npm run meta:export -- --only catalog       # just the catalog feeds
 //
@@ -20,7 +20,7 @@ const { services } = await import('../src/content/services.js');
 
 const args = process.argv.slice(2);
 const opt = (name, def) => { const i = args.indexOf(`--${name}`); return i >= 0 && args[i + 1] ? args[i + 1] : def; };
-const siteUrl = opt('site', process.env.SITE_URL && /^https:/.test(process.env.SITE_URL) ? process.env.SITE_URL : 'https://qodatec.com').replace(/\/$/, '');
+const siteUrl = opt('site', process.env.SITE_URL && /^https:/.test(process.env.SITE_URL) ? process.env.SITE_URL : 'https://qodatechnologies.com').replace(/\/$/, '');
 const outDir = path.resolve(opt('out', 'exports/meta').replace(/^~(?=\/)/, process.env.HOME || '~'));
 const only = opt('only', 'all');
 const pricesFile = path.resolve(opt('prices', 'marketing/prices.json'));

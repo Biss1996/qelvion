@@ -42,7 +42,7 @@ export function routeMeta(pathname) {
     '/about': ['About Qoda Technologies', site.description],
     '/contact': ['Contact Us — Request a Free Consultation', 'Talk to Qoda Technologies about your website, software, app, automation or M-Pesa integration project.'],
     '/privacy': ['Privacy Policy', 'How Qoda Technologies collects, uses and protects personal data.'],
-    '/terms': ['Terms and Conditions', 'Terms governing the use of qodatec.com and the Qoda Demo Lab.'],
+    '/terms': ['Terms and Conditions', 'Terms governing the use of qodatechnologies.com and the Qoda Demo Lab.'],
   };
   if (statics[p]) return { title: statics[p][0], description: statics[p][1] };
   if (p === '/thank-you') return { title: 'Thank you', description: 'Enquiry received.', noindex: true };

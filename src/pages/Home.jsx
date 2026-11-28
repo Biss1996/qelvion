@@ -46,7 +46,7 @@ export default function Home() {
               Digital products that <span className="text-gradient">grow your business.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-q">
-              Qoda Technologies designs, builds and runs websites, custom software, SaaS platforms, mobile apps, automation and M-Pesa payment systems for ambitious businesses in Kenya and around the world.
+              Qoda Technologies designs, builds and runs websites, custom software, SaaS platforms, mobile apps, automation and secure payment integrations for ambitious businesses worldwide.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link to="/contact" className="btn-primary !px-6 !py-4 text-base">Request a Free Consultation <LuArrowRight /></Link>

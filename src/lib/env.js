@@ -3,7 +3,7 @@
 const e = (typeof import.meta !== 'undefined' && import.meta.env) || {};
 
 export const env = {
-  siteUrl: e.VITE_SITE_URL || 'https://qodatec.com',
+  siteUrl: e.VITE_SITE_URL || 'https://qodatechnologies.com',
   gtmId: e.VITE_GTM_ID || '',
   ga4Id: e.VITE_GA4_ID || '',
   googleAdsId: e.VITE_GOOGLE_ADS_ID || '',
@@ -14,6 +14,6 @@ export const env = {
   whatsappKE: e.VITE_WHATSAPP_KE || '254727783444',
   whatsappIntl: e.VITE_WHATSAPP_INTL || e.VITE_WHATSAPP_KE || '254727783444',
   phoneDisplay: e.VITE_PHONE_DISPLAY || '+254 727 783 444',
-  contactEmail: e.VITE_CONTACT_EMAIL || 'hello@qodatec.com',
+  contactEmail: e.VITE_CONTACT_EMAIL || 'hello@qodatechnologies.com',
   isDev: !!e.DEV,
 };

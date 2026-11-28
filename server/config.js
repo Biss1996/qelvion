@@ -43,7 +43,7 @@ export const config = {
     adminEmail: e.ADMIN_NOTIFY_EMAIL || e.ADMIN_EMAIL || '',
     webhookUrl: e.ADMIN_WEBHOOK_URL || '',
     resendKey: e.RESEND_API_KEY || '',
-    fromEmail: e.NOTIFY_FROM_EMAIL || 'Qoda Website <notifications@qodatec.com>',
+    fromEmail: e.NOTIFY_FROM_EMAIL || 'Qoda Website <notifications@qodatechnologies.com>',
   },
 
   spaces: {

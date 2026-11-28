@@ -83,7 +83,7 @@ export default function CampaignPage({ slug }) {
         </div>
       </section>
       <footer className="border-t border-ink/8 py-6 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} Qoda Technologies · <Link to="/privacy" className="underline">Privacy</Link> · <Link to="/terms" className="underline">Terms</Link> · <Link to="/" className="underline">qodatec.com</Link>
+        © {new Date().getFullYear()} Qoda Technologies · <Link to="/privacy" className="underline">Privacy</Link> · <Link to="/terms" className="underline">Terms</Link> · <Link to="/" className="underline">qodatechnologies.com</Link>
       </footer>
     </div>
   );

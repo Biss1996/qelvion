@@ -52,8 +52,8 @@ Both are saved with every enquiry. **Admin → Attribution** shows leads, qualif
 `/lp/<slug>` pages have a single goal (the enquiry form), minimal navigation, a matching demo video and are `noindex`. Match the ad's promise with a variant:
 
 ```
-https://qodatec.com/lp/mpesa-integration?v=shop&utm_source=facebook&utm_medium=paid_social&utm_campaign=mpesa-nov
-https://qodatec.com/lp/business-website?v=kenya&utm_source=google&utm_medium=cpc&utm_campaign=ke-websites
+https://qodatechnologies.com/lp/mpesa-integration?v=shop&utm_source=facebook&utm_medium=paid_social&utm_campaign=mpesa-nov
+https://qodatechnologies.com/lp/business-website?v=kenya&utm_source=google&utm_medium=cpc&utm_campaign=ke-websites
 ```
 
 Add pages and variants in `src/content/campaigns.js`.
