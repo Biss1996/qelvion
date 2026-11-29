@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /demos/*/app
+Disallow: /lp/
+Disallow: /thank-you
+
+Sitemap: https://qodatechnologies.com/sitemap.xml

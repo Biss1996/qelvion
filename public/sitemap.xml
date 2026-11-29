@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://qodatechnologies.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://qodatechnologies.com/services</loc><priority>0.9</priority></url>
+  <url><loc>https://qodatechnologies.com/about</loc><priority>0.7</priority></url>
+  <url><loc>https://qodatechnologies.com/contact</loc><priority>0.9</priority></url>
+  <url><loc>https://qodatechnologies.com/demos</loc><priority>0.8</priority></url>
+  <url><loc>https://qodatechnologies.com/mpesa-integration</loc><priority>0.9</priority></url>
+  <url><loc>https://qodatechnologies.com/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://qodatechnologies.com/terms</loc><priority>0.3</priority></url>
+
+  <!-- Service pages -->
+  <url><loc>https://qodatechnologies.com/services/website-development</loc></url>
+  <url><loc>https://qodatechnologies.com/services/ecommerce-development</loc></url>
+  <url><loc>https://qodatechnologies.com/services/custom-web-applications</loc></url>
+  <url><loc>https://qodatechnologies.com/services/saas-development</loc></url>
+  <url><loc>https://qodatechnologies.com/services/mobile-app-development</loc></url>
+  <url><loc>https://qodatechnologies.com/services/business-automation</loc></url>
+  <url><loc>https://qodatechnologies.com/services/api-integrations</loc></url>
+  <url><loc>https://qodatechnologies.com/services/payment-integration</loc></url>
+  <url><loc>https://qodatechnologies.com/services/business-management-systems</loc></url>
+  <url><loc>https://qodatechnologies.com/services/maintenance-support</loc></url>
+
+  <!-- Solutions and markets -->
+  <url><loc>https://qodatechnologies.com/solutions/website-development-kenya</loc></url>
+  <url><loc>https://qodatechnologies.com/solutions/ecommerce-development-kenya</loc></url>
+  <url><loc>https://qodatechnologies.com/solutions/custom-software-development</loc></url>
+  <url><loc>https://qodatechnologies.com/solutions/saas-development-company</loc></url>
+  <url><loc>https://qodatechnologies.com/solutions/business-automation-solutions</loc></url>
+  <url><loc>https://qodatechnologies.com/solutions/software-development-for-us-businesses</loc></url>
+  <url><loc>https://qodatechnologies.com/solutions/software-development-uk-canada</loc></url>
+
+  <!-- Demo detail pages -->
+  <url><loc>https://qodatechnologies.com/demos/commerce</loc></url>
+  <url><loc>https://qodatechnologies.com/demos/apexbuild</loc></url>
+  <url><loc>https://qodatechnologies.com/demos/suite</loc></url>
+  <url><loc>https://qodatechnologies.com/demos/taskpilot</loc></url>
+  <url><loc>https://qodatechnologies.com/demos/mobile</loc></url>
+  <url><loc>https://qodatechnologies.com/demos/flowsync</loc></url>
+</urlset>
